@@ -1,0 +1,15 @@
+{
+  "name": "prediction-tax",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static prediction-market (Kalshi, Polymarket) rough federal tax estimator with client-side CSV loading (Diamond Ray Inc). Build output in dist/.",
+  "scripts": {
+    "build": "cd src && python3 pdfgen.py",
+    "dev": "wrangler pages dev dist --port 8798",
+    "test": "python3 tests/check.py && python3 tests/calc_check.py",
+    "check-sources": "python3 scripts/check_sources.py"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
